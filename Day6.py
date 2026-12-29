@@ -66,7 +66,6 @@ print(text.find("science"))
 print(text.split())
 
 # string immutable
-
 # incorrect
 word = "Python"
 word[0] = "J"
