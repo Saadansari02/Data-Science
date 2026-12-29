@@ -21,11 +21,14 @@ assessments and future projects.
 
 ## 📅 Daily Learning Tracker
 
-| Day | Topic | Assignments | Quiz Score | Status |
-|---|---|---|---|---|
-| 01 | Python Basics | 5/5 | 5/5 | ✅ Completed |
-| 02 | Variables and Data Types | 5/5 | 8/8 | ✅ Completed |
-| 03 | Upcoming Lesson | - | - | ⏳ Pending |
+| Day | Topic | Status |
+|-----|-------|--------|
+| 01 | Python Introduction | ✅ Completed |
+| 02 | Variables and Data Types | ✅ Completed |
+| 03 | Input and Operators | ✅ Completed |
+| 04 | Conditional Statements | ✅ Completed |
+| 05 | Loops | ✅ Completed |
+| 06 | Strings | ⏳ Upcoming |
 
 ---
 
@@ -33,9 +36,9 @@ assessments and future projects.
 
 - [x] Python Introduction
 - [x] Variables and Data Types
-- [ ] Operators
-- [ ] Conditional Statements
-- [ ] Loops
+- [x] Operators
+- [x] Conditional Statements
+- [x] Loops
 - [ ] Strings
 - [ ] Lists and Tuples
 - [ ] Sets and Dictionaries
@@ -55,6 +58,9 @@ assessments and future projects.
 
 - [Day 1 - Python Basics](day1.py)
 - [Day 2 - Variables and Data Types](day2.py)
+- [Day 3 - Input and Operators](day3.py)
+- [Day 4 - Conditional Statements](day4.py)
+- [Day 5 - Loops](day5.py)
 - [Study Notes](Notes/)
 
 ---
