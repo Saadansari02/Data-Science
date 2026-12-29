@@ -28,7 +28,8 @@ assessments and future projects.
 | 03 | Input and Operators | ✅ Completed |
 | 04 | Conditional Statements | ✅ Completed |
 | 05 | Loops | ✅ Completed |
-| 06 | Strings | ⏳ Upcoming |
+| 06 | Strings | ✅ Completed |
+| 07 | Lists | ⏳ Upcoming |
 
 ---
 
@@ -39,7 +40,7 @@ assessments and future projects.
 - [x] Operators
 - [x] Conditional Statements
 - [x] Loops
-- [ ] Strings
+- [x] Strings
 - [ ] Lists and Tuples
 - [ ] Sets and Dictionaries
 - [ ] Functions
@@ -61,6 +62,7 @@ assessments and future projects.
 - [Day 3 - Input and Operators](day3.py)
 - [Day 4 - Conditional Statements](day4.py)
 - [Day 5 - Loops](day5.py)
+- [Day 6 - Strings](day6.py)
 - [Study Notes](Notes/)
 
 ---

@@ -1,0 +1,21 @@
+# Day 6 - Python Strings
+
+- String: Sequence of characters.
+- Positive indexing starts from 0.
+- Negative indexing starts from -1.
+- Slicing: string[start:stop:step]
+- Stop index is excluded.
+- [::-1] reverses a string.
+- len(): Returns string length.
+- upper(): Converts to uppercase.
+- lower(): Converts to lowercase.
+- title(): Capitalizes words.
+- strip(): Removes surrounding spaces.
+- replace(): Replaces text.
+- split(): Splits text into a list.
+- count(): Counts occurrences.
+- find(): Finds the first matching index.
+- isalpha(): Checks alphabetic characters.
+- isdigit(): Checks digit characters.
+- Strings are immutable.
+- Strings are useful in data cleaning and text analysis.
