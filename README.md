@@ -9,7 +9,7 @@ From Python Beginner to Data Scientist
   <img src="https://img.shields.io/badge/Days_Completed-7-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Assignments-30-orange?style=for-the-badge">
   <img src="https://img.shields.io/badge/Quiz_Accuracy-100%25-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Week_1_Score-95%25-brightgreen">
+  <img src="https://img.shields.io/badge/Week_1_Score-95%25-brightgreen?style=for-the-badge">
 </p>
 
 ---
