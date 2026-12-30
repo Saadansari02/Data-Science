@@ -6,8 +6,8 @@ From Python Beginner to Data Scientist
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Days_Completed-2-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Assignments-10-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Days_Completed-6-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assignments-30-orange?style=for-the-badge">
   <img src="https://img.shields.io/badge/Quiz_Accuracy-100%25-green?style=for-the-badge">
 </p>
 
